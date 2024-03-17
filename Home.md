@@ -9,15 +9,16 @@ a collection of basic examples to introduce students to the fundamental physical
  
 ![ASU](https://github.com/malekmaher399/EXA/blob/main/SC.png)
 
-## How to login
+## How to login and submit a homeworke
 
 1.open websait 
 
-2.IT creat your acc
+![ASU](https://github.com/malekmaher399/EXA/blob/main/Screenshot%20.png)
+
+2.Go to the section
 
 3.inter your email and pass
 
-![ASU](https://github.com/malekmaher399/EXA/blob/main/Screenshot%20.png)
 ## instruction of Edugate System
 1. Create HomeWorks for students
 2. Podcast
