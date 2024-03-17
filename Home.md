@@ -17,7 +17,9 @@ a collection of basic examples to introduce students to the fundamental physical
 
 2.Go to the section
 
-3.inter your email and pass
+![](https://github.com/malekmaher399/EXA/blob/main/2.png)
+
+3.Choose the assignment submission file
 
 ## instruction of Edugate System
 1. Create HomeWorks for students
